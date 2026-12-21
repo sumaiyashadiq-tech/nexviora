@@ -13,6 +13,7 @@ import { Badge } from '@/components/ui/badge';
 import { buttonClasses } from '@/components/ui/button';
 import { ShareCourseButton } from '@/components/catalog/share-course-button';
 import { CourseYouTubeSection } from '@/components/learning/course-youtube-section';
+import { TrilingualLessonExplorer } from '@/components/learning/trilingual-lesson-explorer';
 import { getAgCourseBySlug, getAgDomainBySlug } from '@/data/ag-course-catalog';
 import { buildCourseManual } from '@/lib/course-manual-builder';
 
@@ -95,6 +96,12 @@ export default async function LibraryCourseDetailPage({
             </Link>
           </div>
         </section>
+
+        {/* Complete Trilingual Teaching Guide + Matching Voice */}
+        <TrilingualLessonExplorer
+          courseTitle={course.title}
+          domainName={course.domainName}
+        />
 
         {/* Learning Outcomes & Skills */}
         <section className="grid gap-5 md:grid-cols-2">

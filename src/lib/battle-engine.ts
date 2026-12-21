@@ -122,11 +122,16 @@ export function joinBattleRoom(
     return { ok: false, error: 'This battle room already has two players.' };
   }
 
+  const hostQuestions = room.players[0]?.questionOrder ?? buildPlayerOrder(room.courseSlug);
+
   room.players.push({
     id: playerId,
     displayName,
     ready: true,
-    questionOrder: buildPlayerOrder(room.courseSlug),
+    questionOrder: hostQuestions.map((item) => ({
+      question: item.question,
+      shuffledOptions: [...item.shuffledOptions],
+    })),
     answers: {},
     totalScore: 0,
     correctCount: 0,

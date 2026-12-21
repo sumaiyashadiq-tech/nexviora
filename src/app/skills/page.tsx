@@ -3,6 +3,7 @@ import { AlertTriangle, ArrowRight, Wrench } from 'lucide-react';
 import { ShellWrapper } from '@/components/shell-wrapper';
 import { Badge } from '@/components/ui/badge';
 import { createClient } from '@/lib/supabase/server';
+import { toSkillSlug } from '@/lib/skill-guide-builder';
 
 export default async function SkillsPage() {
   const supabase = await createClient();
@@ -94,9 +95,13 @@ export default async function SkillsPage() {
                     </div>
                     <div className="flex flex-wrap gap-2">
                       {(course.skills ?? []).map((skill) => (
-                        <Badge key={skill} tone="neutral">
+                        <Link
+                          key={skill}
+                          href={`/skills/${toSkillSlug(skill)}?name=${encodeURIComponent(skill)}&course=${encodeURIComponent(course.title)}`}
+                          className="inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 text-xs font-medium text-[var(--fg)] transition-colors hover:border-[var(--accent-career)] hover:text-[var(--accent-career)]"
+                        >
                           {skill}
-                        </Badge>
+                        </Link>
                       ))}
                     </div>
                   </section>
@@ -117,11 +122,16 @@ export default async function SkillsPage() {
                         key={row.id}
                         className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3.5 py-2.5 text-sm"
                       >
-                        <p className="font-medium">{row.name}</p>
+                        <Link
+                          href={`/skills/${toSkillSlug(row.name)}?name=${encodeURIComponent(row.name)}${c ? `&course=${encodeURIComponent(c.title)}` : ''}`}
+                          className="font-medium hover:text-[var(--accent-career)] hover:underline"
+                        >
+                          {row.name}
+                        </Link>
                         {c && (
                           <Link
                             href={`/courses/${c.slug}`}
-                            className="text-xs text-[var(--accent-career)] hover:underline"
+                            className="block text-xs text-[var(--accent-career)] hover:underline"
                           >
                             {c.title}
                           </Link>

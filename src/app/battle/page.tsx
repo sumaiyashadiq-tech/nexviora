@@ -5,7 +5,7 @@ import { BattleWorkbench } from '@/components/battle/battle-workbench';
 export default async function BattlePage({
   searchParams,
 }: {
-  searchParams: Promise<{ course?: string }>;
+  searchParams: Promise<{ course?: string; code?: string }>;
 }) {
   const params = await searchParams;
   return (
@@ -17,10 +17,10 @@ export default async function BattlePage({
             Two-Player Course Battle
           </h1>
           <p className="text-sm text-[var(--fg-muted)]">
-            Create a room with an expiring invite code, share it with a peer, and compete on independent shuffled question sets scored authoritatively by the server.
+            Create a room with an expiring invite code or shareable link, invite a friend, and compete on the exact same synchronized questions scored authoritatively by the server.
           </p>
         </div>
-        <BattleWorkbench initialCourseSlug={params.course} />
+        <BattleWorkbench initialCourseSlug={params.course} initialJoinCode={params.code} />
       </div>
     </ShellWrapper>
   );

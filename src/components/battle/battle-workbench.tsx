@@ -43,7 +43,13 @@ function nowMs(): number {
   return Date.now();
 }
 
-export function BattleWorkbench({ initialCourseSlug }: { initialCourseSlug?: string }) {
+export function BattleWorkbench({
+  initialCourseSlug,
+  initialJoinCode,
+}: {
+  initialCourseSlug?: string;
+  initialJoinCode?: string;
+}) {
   const defaultSlug = COURSE_ENRICHMENTS.some((c) => c.slug === initialCourseSlug)
     ? initialCourseSlug!
     : 'data-analytics';
@@ -51,10 +57,11 @@ export function BattleWorkbench({ initialCourseSlug }: { initialCourseSlug?: str
   const [playerId] = useState(() => `p-${Math.random().toString(36).slice(2, 10)}`);
   const [displayName, setDisplayName] = useState('');
   const [courseSlug, setCourseSlug] = useState(defaultSlug);
-  const [joinCode, setJoinCode] = useState('');
+  const [joinCode, setJoinCode] = useState((initialJoinCode ?? '').toUpperCase());
   const [room, setRoom] = useState<BattleState | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
   const questionShownAtRef = useRef<number>(0);
 
   useEffect(() => {
@@ -184,9 +191,29 @@ export function BattleWorkbench({ initialCourseSlug }: { initialCourseSlug?: str
           </div>
 
           {room.status === 'waiting' && (
-            <p className="text-sm text-[var(--fg-muted)]">
-              Share invite code <strong className="font-mono">{room.code}</strong> with your friend to join this battle (expires in 30 minutes).
-            </p>
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-dashed border-[var(--border)] bg-[var(--bg)] p-3.5 text-sm text-[var(--fg-muted)]">
+              <span>
+                Share invite code <strong className="font-mono text-[var(--fg)]">{room.code}</strong> or send the invite link (expires in 30 minutes).
+              </span>
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={async () => {
+                  try {
+                    const url = `${window.location.origin}/battle?code=${encodeURIComponent(room.code)}`;
+                    await navigator.clipboard.writeText(url);
+                    setLinkCopied(true);
+                    window.setTimeout(() => setLinkCopied(false), 2000);
+                  } catch {
+                    // ignore
+                  }
+                }}
+              >
+                <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{linkCopied ? 'Invite link copied' : 'Copy Invite Link'}</span>
+              </Button>
+            </div>
           )}
 
           {room.status === 'finished' && (
@@ -232,7 +259,7 @@ export function BattleWorkbench({ initialCourseSlug }: { initialCourseSlug?: str
 
         {!nextQ && room.status !== 'finished' && (
           <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center text-sm text-[var(--fg-muted)]">
-            You have completed your independent shuffled set! Waiting for your opponent to finish…
+            You have completed all synchronized battle questions! Waiting for your opponent to finish…
           </div>
         )}
       </div>
@@ -244,7 +271,7 @@ export function BattleWorkbench({ initialCourseSlug }: { initialCourseSlug?: str
       <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 text-xs text-[var(--fg-muted)]">
         <p className="font-semibold text-[var(--fg)]">Transparent Scoring Rules (Published Before Start)</p>
         <p className="mt-1">
-          +100 pts per correct answer · Up to +30 pts speed bonus · +50 pts completion bonus. Ties break by correct answers, then lower total response time, then shared tie. Each player receives an independent shuffled question order.
+          +100 pts per correct answer · Up to +30 pts speed bonus · +50 pts completion bonus. Ties break by correct answers, then lower total response time, then shared tie. Both players receive the exact same synchronized questions in the same order.
         </p>
       </section>
 
