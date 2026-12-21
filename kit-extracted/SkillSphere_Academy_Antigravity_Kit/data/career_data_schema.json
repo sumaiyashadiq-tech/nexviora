@@ -1,0 +1,42 @@
+{
+  "employer": {
+    "name": "string",
+    "official_careers_url": "url|null",
+    "employer_type": "string"
+  },
+  "role": {
+    "title": "string",
+    "course_slug": "string",
+    "domain": "string",
+    "experience_min_years": "number|null",
+    "experience_max_years": "number|null"
+  },
+  "location": {
+    "city": "string|null",
+    "state": "string|null",
+    "country": "India",
+    "work_mode": "onsite|hybrid|remote|unknown"
+  },
+  "compensation": {
+    "min": "number|null",
+    "max": "number|null",
+    "currency": "INR",
+    "pay_period": "year|month|hour|unknown",
+    "basis": "published|reported_estimate|market_estimate|not_disclosed"
+  },
+  "evidence": {
+    "source_url": "url",
+    "publisher": "string",
+    "source_type": "official_job_post|salary_disclosure|salary_platform|industry_report",
+    "checked_at": "ISO-8601",
+    "valid_until": "ISO-8601|null",
+    "status": "current_verified|historical_signal|employer_target|estimate|not_verified",
+    "notes": "string"
+  },
+  "display_rules": [
+    "Never imply employer target is a current vacancy",
+    "Never convert annual CTC to monthly take-home without explicit calculation and caveat",
+    "Show salary estimate label and source",
+    "Display Not publicly disclosed when evidence is absent"
+  ]
+}

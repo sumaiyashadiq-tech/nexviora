@@ -1,0 +1,21 @@
+ANTI GRAVITY — READ THIS FIRST
+
+The attached NEXVIORA_FULL_PRODUCT_REPAIR_SPEC.md is the complete requirement. Read it from beginning to end before editing.
+
+The current app is NOT acceptable because it is mostly frontend wording/mock-up: key home-page actions are missing, auth/session is not working, backend Skills are broken, courses lack full lessons/manuals, YouTube resources are missing, and AI voice must match Tamil/English/Tanglish.
+
+Take ownership of the EXISTING project. Back it up, audit the root causes, and implement the requirements end-to-end in the existing codebase. Do not create a new project, do not merely redesign the UI, and do not stop at a plan.
+
+CRITICAL HOME PAGE ITEMS THAT MUST BE VISIBLE AND WORK:
+1. Sign up
+2. Log in
+3. Continue with Google
+4. Explore 12 Domains
+5. Start Aptitude Quiz
+6. Two Player Battle
+
+Also restore every original course across all 12 domains, build detailed course modules and manuals, add relevant verified YouTube videos for each course where available, repair backend Skills/database operations, and implement real authentication/session handling.
+
+Follow the implementation order and acceptance tests in the specification. Do not fake credentials, course data, video IDs, or test results. If external credentials are missing, finish all possible implementation and list the exact setup still required.
+
+At the end, give the full required PASS / FAIL / BLOCKED report and evidence. Do not say "completed" unless the real flows have been tested.

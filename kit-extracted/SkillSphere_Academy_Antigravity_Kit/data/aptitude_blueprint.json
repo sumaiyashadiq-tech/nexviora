@@ -1,0 +1,320 @@
+{
+  "difficulty": {
+    "easy": {
+      "label": "Easy / Low",
+      "default_seconds_per_question": 60
+    },
+    "medium": {
+      "label": "Medium",
+      "default_seconds_per_question": 90
+    },
+    "hard": {
+      "label": "Hard / High",
+      "default_seconds_per_question": 120
+    }
+  },
+  "defaults": {
+    "questions_per_attempt": 20,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "one_question_at_a_time": true,
+    "server_authoritative_timer": true,
+    "show_explanations_after_submit": true
+  },
+  "profiles": {
+    "Data Analytics": {
+      "domain": "Data Analytics",
+      "aptitude_profile": "analytics",
+      "question_topics": [
+        "percentages, averages, ratios, chart reading, data quality, statistics, SQL, Excel, dashboard interpretation"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Power BI": {
+      "domain": "Data Analytics",
+      "aptitude_profile": "bi",
+      "question_topics": [
+        "KPI selection, chart choice, dashboard critique, DAX logic, filter context, business scenarios"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Tableau": {
+      "domain": "Data Analytics",
+      "aptitude_profile": "bi",
+      "question_topics": [
+        "KPI selection, chart choice, dashboard critique, DAX logic, filter context, business scenarios"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Business Analytics": {
+      "domain": "Business Analytics",
+      "aptitude_profile": "business",
+      "question_topics": [
+        "business cases, stakeholder reasoning, prioritization, break-even, process metrics, communication"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Generative AI": {
+      "domain": "Artificial Intelligence",
+      "aptitude_profile": "ai",
+      "question_topics": [
+        "prompt evaluation, model limitations, task decomposition, hallucination spotting, output verification, AI use cases"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Prompt Engineering": {
+      "domain": "Artificial Intelligence",
+      "aptitude_profile": "ai",
+      "question_topics": [
+        "prompt evaluation, model limitations, task decomposition, hallucination spotting, output verification, AI use cases"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "AI Ethics & Governance": {
+      "domain": "Artificial Intelligence",
+      "aptitude_profile": "governance",
+      "question_topics": [
+        "risk identification, privacy principles, fairness scenarios, policy interpretation, audit evidence"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "AI Product Management": {
+      "domain": "Artificial Intelligence",
+      "aptitude_profile": "product",
+      "question_topics": [
+        "user stories, prioritization, product metrics, market sizing, roadmap trade-offs, stakeholder communication"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Project Management": {
+      "domain": "Business Management",
+      "aptitude_profile": "management",
+      "question_topics": [
+        "planning, estimation, dependencies, risk, resource allocation, leadership scenarios"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Agile & Scrum": {
+      "domain": "Business Management",
+      "aptitude_profile": "agile",
+      "question_topics": [
+        "Scrum events, roles, backlog ordering, sprint metrics, impediment handling, team scenarios"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Product Management": {
+      "domain": "Business Management",
+      "aptitude_profile": "product",
+      "question_topics": [
+        "user stories, prioritization, product metrics, market sizing, roadmap trade-offs, stakeholder communication"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "UI/UX Design": {
+      "domain": "UI/UX Design",
+      "aptitude_profile": "design",
+      "question_topics": [
+        "design principles, accessibility, wireframe critique, usability, visual hierarchy, typography, prototyping"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Graphic Design": {
+      "domain": "UI/UX Design",
+      "aptitude_profile": "design",
+      "question_topics": [
+        "design principles, accessibility, wireframe critique, usability, visual hierarchy, typography, prototyping"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Digital Marketing": {
+      "domain": "Digital Marketing",
+      "aptitude_profile": "marketing",
+      "question_topics": [
+        "SEO fundamentals, campaign metrics, audience segmentation, content strategy, conversion analysis"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Cybersecurity GRC": {
+      "domain": "Cybersecurity",
+      "aptitude_profile": "security",
+      "question_topics": [
+        "risk assessment, control mapping, compliance scenarios, incident documentation, evidence handling"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Cloud Fundamentals": {
+      "domain": "Cloud Computing",
+      "aptitude_profile": "cloud",
+      "question_topics": [
+        "cloud service models, shared responsibility, IAM basics, storage, networking, cost and reliability"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Manual Testing": {
+      "domain": "Software Testing",
+      "aptitude_profile": "testing",
+      "question_topics": [
+        "test design, boundary values, equivalence classes, defect severity, regression, exploratory testing"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "IT Service Management": {
+      "domain": "IT Management",
+      "aptitude_profile": "it",
+      "question_topics": [
+        "incident priority, SLA, service lifecycle, knowledge management, troubleshooting"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Technical Writing": {
+      "domain": "Technical Communication",
+      "aptitude_profile": "communication",
+      "question_topics": [
+        "audience analysis, editing, information architecture, plain language, technical accuracy"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "Data Privacy Management": {
+      "domain": "Data Privacy",
+      "aptitude_profile": "privacy",
+      "question_topics": [
+        "data lifecycle, lawful processing concepts, minimization, retention, access requests, breach response"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    },
+    "No-Code Automation": {
+      "domain": "Automation",
+      "aptitude_profile": "automation",
+      "question_topics": [
+        "workflow logic, triggers/actions, branching, error handling, data mapping, reliability"
+      ],
+      "recommended_sections": [
+        "domain concepts",
+        "scenario-based application",
+        "logic and interpretation",
+        "practical tool/workflow decisions"
+      ],
+      "question_design": "Write original, unambiguous MCQs with one best answer, plausible distractors, rationale, difficulty, topic and estimated time. Do not reuse generic arithmetic-only questions for every domain."
+    }
+  }
+}

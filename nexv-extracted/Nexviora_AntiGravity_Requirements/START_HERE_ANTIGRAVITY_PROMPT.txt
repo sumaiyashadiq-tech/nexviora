@@ -1,0 +1,7 @@
+You are responsible for implementing the complete Nexviora requirements in the attached NEXVIORA_MASTER_REQUIREMENTS.md.
+
+Read the entire specification before making changes. Audit the existing project first, preserve all existing working code/data, and make a backup/checkpoint. Then implement and test the requirements end-to-end. The most important catalog requirement is to recover and add EVERY original course across all 12 domains; do not settle for a small subset and do not invent missing courses.
+
+Do not stop after producing a plan or UI mock-up. Work directly in the existing project. Never expose secrets or claim an integration passed without a real test. If external credentials or account authorization are required, finish all possible code work and list the exact remaining action.
+
+Follow the specification's testing checklist and provide the required final implementation report.

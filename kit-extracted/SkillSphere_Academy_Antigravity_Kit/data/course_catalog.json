@@ -1,0 +1,677 @@
+{
+  "academy": "SkillSphere Academy",
+  "note": "Domain is a broad area of study, not necessarily a separate college department.",
+  "domains": [
+    {
+      "name": "Data Analytics",
+      "courses": [
+        {
+          "title": "Data Analytics",
+          "slug": "data-analytics",
+          "required_skills": [
+            "Excel",
+            "Statistics",
+            "Data Interpretation"
+          ],
+          "illustrative_related_roles": [
+            "Data Analyst",
+            "Junior Data Analyst",
+            "Reporting Analyst",
+            "MIS Analyst"
+          ],
+          "aptitude_profile": "analytics",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "Power BI",
+          "slug": "power-bi",
+          "required_skills": [
+            "Dashboard Creation",
+            "DAX",
+            "Data Visualization"
+          ],
+          "illustrative_related_roles": [
+            "Power BI Developer",
+            "BI Analyst",
+            "Reporting Analyst"
+          ],
+          "aptitude_profile": "bi",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "Tableau",
+          "slug": "tableau",
+          "required_skills": [
+            "Dashboard Design",
+            "Data Visualization"
+          ],
+          "illustrative_related_roles": [
+            "Tableau Developer",
+            "BI Analyst",
+            "Data Visualization Analyst"
+          ],
+          "aptitude_profile": "bi",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Business Analytics",
+      "courses": [
+        {
+          "title": "Business Analytics",
+          "slug": "business-analytics",
+          "required_skills": [
+            "Excel",
+            "Analytical Thinking",
+            "Business Knowledge"
+          ],
+          "illustrative_related_roles": [
+            "Business Analyst",
+            "Business Operations Analyst",
+            "Strategy Analyst"
+          ],
+          "aptitude_profile": "business",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "courses": [
+        {
+          "title": "Generative AI",
+          "slug": "generative-ai",
+          "required_skills": [
+            "ChatGPT",
+            "Gemini",
+            "Prompt Writing"
+          ],
+          "illustrative_related_roles": [
+            "Generative AI Associate",
+            "AI Content Specialist",
+            "AI Workflow Analyst"
+          ],
+          "aptitude_profile": "ai",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "Prompt Engineering",
+          "slug": "prompt-engineering",
+          "required_skills": [
+            "Prompt Design",
+            "Critical Thinking"
+          ],
+          "illustrative_related_roles": [
+            "Prompt Specialist",
+            "AI Workflow Designer",
+            "Conversation Designer"
+          ],
+          "aptitude_profile": "ai",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "AI Ethics & Governance",
+          "slug": "ai-ethics-and-governance",
+          "required_skills": [
+            "AI Ethics",
+            "Research",
+            "Data Privacy"
+          ],
+          "illustrative_related_roles": [
+            "AI Governance Analyst",
+            "Responsible AI Associate",
+            "AI Risk Analyst"
+          ],
+          "aptitude_profile": "governance",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "AI Product Management",
+          "slug": "ai-product-management",
+          "required_skills": [
+            "Product Strategy",
+            "Market Research",
+            "Communication"
+          ],
+          "illustrative_related_roles": [
+            "AI Product Associate",
+            "Product Analyst",
+            "AI Product Manager"
+          ],
+          "aptitude_profile": "product",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Business Management",
+      "courses": [
+        {
+          "title": "Project Management",
+          "slug": "project-management",
+          "required_skills": [
+            "Planning",
+            "Leadership",
+            "Time Management"
+          ],
+          "illustrative_related_roles": [
+            "Project Coordinator",
+            "Project Analyst",
+            "Junior Project Manager"
+          ],
+          "aptitude_profile": "management",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "Agile & Scrum",
+          "slug": "agile-and-scrum",
+          "required_skills": [
+            "Agile Methodology",
+            "Team Coordination"
+          ],
+          "illustrative_related_roles": [
+            "Scrum Master Associate",
+            "Agile Coordinator",
+            "Delivery Coordinator"
+          ],
+          "aptitude_profile": "agile",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "Product Management",
+          "slug": "product-management",
+          "required_skills": [
+            "Product Strategy",
+            "Decision Making"
+          ],
+          "illustrative_related_roles": [
+            "Associate Product Manager",
+            "Product Analyst",
+            "Product Operations Associate"
+          ],
+          "aptitude_profile": "product",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UI/UX Design",
+      "courses": [
+        {
+          "title": "UI/UX Design",
+          "slug": "ui/ux-design",
+          "required_skills": [
+            "Figma",
+            "Wireframing",
+            "Prototyping"
+          ],
+          "illustrative_related_roles": [
+            "UI Designer",
+            "UX Designer",
+            "Product Designer"
+          ],
+          "aptitude_profile": "design",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        },
+        {
+          "title": "Graphic Design",
+          "slug": "graphic-design",
+          "required_skills": [
+            "Canva",
+            "Photoshop",
+            "Typography"
+          ],
+          "illustrative_related_roles": [
+            "Graphic Designer",
+            "Visual Designer",
+            "Marketing Designer"
+          ],
+          "aptitude_profile": "design",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Digital Marketing",
+      "courses": [
+        {
+          "title": "Digital Marketing",
+          "slug": "digital-marketing",
+          "required_skills": [
+            "SEO",
+            "Social Media",
+            "Content Creation"
+          ],
+          "illustrative_related_roles": [
+            "SEO Associate",
+            "Social Media Executive",
+            "Digital Marketing Analyst"
+          ],
+          "aptitude_profile": "marketing",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "courses": [
+        {
+          "title": "Cybersecurity GRC",
+          "slug": "cybersecurity-grc",
+          "required_skills": [
+            "Risk Analysis",
+            "Compliance",
+            "Documentation"
+          ],
+          "illustrative_related_roles": [
+            "GRC Analyst",
+            "IT Risk Associate",
+            "Compliance Analyst"
+          ],
+          "aptitude_profile": "security",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud Computing",
+      "courses": [
+        {
+          "title": "Cloud Fundamentals",
+          "slug": "cloud-fundamentals",
+          "required_skills": [
+            "AWS Basics",
+            "Azure Basics",
+            "Cloud Concepts"
+          ],
+          "illustrative_related_roles": [
+            "Cloud Support Associate",
+            "Junior Cloud Engineer",
+            "Cloud Operations Analyst"
+          ],
+          "aptitude_profile": "cloud",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Software Testing",
+      "courses": [
+        {
+          "title": "Manual Testing",
+          "slug": "manual-testing",
+          "required_skills": [
+            "Test Cases",
+            "Bug Reporting",
+            "Attention to Detail"
+          ],
+          "illustrative_related_roles": [
+            "Manual QA Tester",
+            "QA Analyst",
+            "Test Engineer"
+          ],
+          "aptitude_profile": "testing",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IT Management",
+      "courses": [
+        {
+          "title": "IT Service Management",
+          "slug": "it-service-management",
+          "required_skills": [
+            "IT Fundamentals",
+            "Documentation",
+            "Problem Solving"
+          ],
+          "illustrative_related_roles": [
+            "IT Support Analyst",
+            "Service Desk Analyst",
+            "ITSM Analyst"
+          ],
+          "aptitude_profile": "it",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Technical Communication",
+      "courses": [
+        {
+          "title": "Technical Writing",
+          "slug": "technical-writing",
+          "required_skills": [
+            "English",
+            "Documentation",
+            "Research"
+          ],
+          "illustrative_related_roles": [
+            "Technical Writer",
+            "Documentation Specialist",
+            "Content Designer"
+          ],
+          "aptitude_profile": "communication",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Privacy",
+      "courses": [
+        {
+          "title": "Data Privacy Management",
+          "slug": "data-privacy-management",
+          "required_skills": [
+            "Privacy Principles",
+            "Compliance",
+            "Research"
+          ],
+          "illustrative_related_roles": [
+            "Privacy Analyst",
+            "Data Protection Associate",
+            "Privacy Operations Analyst"
+          ],
+          "aptitude_profile": "privacy",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automation",
+      "courses": [
+        {
+          "title": "No-Code Automation",
+          "slug": "no-code-automation",
+          "required_skills": [
+            "Make",
+            "Zapier",
+            "Workflow Design"
+          ],
+          "illustrative_related_roles": [
+            "Automation Specialist",
+            "No-Code Developer",
+            "Workflow Analyst"
+          ],
+          "aptitude_profile": "automation",
+          "content_requirements": [
+            "overview",
+            "learning_outcomes",
+            "level_and_duration",
+            "module_roadmap",
+            "verified_english_resources",
+            "verified_tamil_resources",
+            "career_evidence_tamil_nadu_and_india",
+            "resume_format",
+            "portfolio_guide",
+            "domain_specific_aptitude",
+            "tanglish_guide",
+            "rating"
+          ]
+        }
+      ]
+    }
+  ]
+}

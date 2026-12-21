@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Nexviora Theme Tokens */
+:root {
+  /* Dark palette reference tokens */
+  --nx-navy: #1c2839;
+  --nx-slate-dark: #2d3d52;
+  --nx-slate: #415169;
+  --nx-muted-blue: #5e6d88;
+
+  /* Light Theme — Classic Neutrals (warm white, off-white, soft greys, deep readable text) */
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --surface-muted: #f1f0ec;
+  --border: #d9d6ce;
+  --fg: #1c2839;
+  --fg-muted: #4b5563;
+  --accent-career: #2d3d52;
+  --accent-career-fg: #f8fafc;
+  --accent-career-soft: rgba(45, 61, 82, 0.1);
+  --accent-ai: #415169;
+  --accent-ai-fg: #f8fafc;
+  --accent-ai-soft: rgba(65, 81, 105, 0.11);
+  --danger: #b91c1c;
+  --warning: #b45309;
+  --success: #15803d;
+
+  /* Legacy aliases retained for existing components */
+  --ss-espresso: #1c2839;
+  --ss-clay: #415169;
+  --ss-taupe: #5e6d88;
+  --ss-stone: #cbd5e1;
+  --ss-cream: #f8fafc;
+}
+
+.dark {
+  /* Dark Theme — Supplied Blue-Grey Palette */
+  --bg: #1c2839;
+  --surface: #2d3d52;
+  --surface-muted: #415169;
+  --border: #5e6d88;
+  --fg: #f3f6fa;
+  --fg-muted: #cbd5e1;
+  --accent-career: #5e6d88;
+  --accent-career-fg: #ffffff;
+  --accent-career-soft: rgba(94, 109, 136, 0.32);
+  --accent-ai: #f3f6fa;
+  --accent-ai-fg: #1c2839;
+  --accent-ai-soft: rgba(243, 246, 250, 0.14);
+  --danger: #fca5a5;
+  --warning: #fcd34d;
+  --success: #86efac;
+
+  --ss-espresso: #1c2839;
+  --ss-clay: #415169;
+  --ss-taupe: #5e6d88;
+  --ss-stone: #cbd5e1;
+  --ss-cream: #f3f6fa;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--fg);
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent-career);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes nx-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nx-fade-in {
+  animation: nx-fade-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.nx-card-lift {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.nx-card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -12px rgba(28, 40, 57, 0.16);
+}
+
+.dark .nx-card-lift:hover {
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.45);
+}
+
+details.nx-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+details.nx-accordion[open] .nx-chevron {
+  transform: rotate(180deg);
+}
+
+.nx-chevron {
+  transition: transform 180ms ease;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm 14mm 18mm 14mm;
+    @bottom-right {
+      content: "Page " counter(page) " of " counter(pages);
+      font-size: 9pt;
+      color: #4b5563;
+    }
+    @bottom-left {
+      content: "Nexviora — Tanglish Study Manual";
+      font-size: 9pt;
+      color: #4b5563;
+    }
+  }
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #1c2839 !important;
+    font-size: 10.5pt;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .print-card {
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+}
