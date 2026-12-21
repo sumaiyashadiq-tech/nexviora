@@ -21,15 +21,60 @@ export async function generateMetadata(): Promise<Metadata> {
   const brand = await getBrandSettings();
   const displayName =
     brand.appName === 'SkillSphere Academy' ? 'Nexviora' : brand.appName;
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '') ||
+    'https://nexviora-wd2s.vercel.app';
+  const description =
+    'Explore 12 domains and 115 non-coding career & AI literacy courses with voice-first lessons, Tanglish printable PDF guides, aptitude quizzes, and 2-player course battles.';
+
   return {
-    metadataBase: new URL(
-      process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nexviora-wd2s.vercel.app',
-    ),
+    metadataBase: new URL(siteUrl),
     title: {
-      default: displayName,
+      default: `${displayName} — Non-Coding Careers & AI Academy`,
       template: `%s | ${displayName}`,
     },
-    description: brand.tagline,
+    description: brand.tagline || description,
+    keywords: [
+      'Nexviora',
+      'non-coding career courses',
+      'AI literacy',
+      'Tanglish study guides',
+      'Tamil tech learning',
+      'data analytics',
+      'UI UX design',
+      'software testing',
+      'aptitude quiz',
+      'online learning academy India',
+    ],
+    authors: [{ name: displayName }],
+    creator: displayName,
+    publisher: displayName,
+    alternates: {
+      canonical: '/',
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
+    },
+    openGraph: {
+      type: 'website',
+      locale: 'en_IN',
+      url: siteUrl,
+      siteName: displayName,
+      title: `${displayName} — Non-Coding Careers & AI Academy`,
+      description,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${displayName} — Non-Coding Careers & AI Academy`,
+      description,
+    },
   };
 }
 
