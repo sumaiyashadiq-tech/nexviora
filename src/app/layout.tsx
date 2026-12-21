@@ -22,6 +22,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const displayName =
     brand.appName === 'SkillSphere Academy' ? 'Nexviora' : brand.appName;
   return {
+    metadataBase: new URL(
+      process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nexviora-wd2s.vercel.app',
+    ),
     title: {
       default: displayName,
       template: `%s | ${displayName}`,
