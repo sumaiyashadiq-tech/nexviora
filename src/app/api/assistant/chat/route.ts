@@ -87,7 +87,7 @@ function buildGroundedHelp(
   if (lower.includes('login') || lower.includes('sign') || lower.includes('password') || lower.includes('google')) {
     return {
       reply:
-        'Use /login for Google, Microsoft, Phone OTP, or Email/Password sign-in, /signup to register, and /forgot-password to reset your password.',
+        'Use /login for Google or Email/Password sign-in, /signup to register, and /forgot-password to reset your password.',
       matches,
     };
   }
@@ -122,16 +122,28 @@ export async function POST(request: Request) {
     );
   }
 
-  const apiKey = process.env.OPENAI_API_KEY?.trim();
+  const groqKey = process.env.GROQ_API_KEY?.trim();
+  const openaiKey = process.env.OPENAI_API_KEY?.trim();
+  const provider = groqKey ? 'groq' : openaiKey ? 'openai' : null;
+  const apiKey = groqKey || openaiKey || '';
+  const apiUrl =
+    provider === 'groq'
+      ? 'https://api.groq.com/openai/v1/chat/completions'
+      : 'https://api.openai.com/v1/chat/completions';
+  const model =
+    provider === 'groq'
+      ? process.env.GROQ_MODEL?.trim() || 'openai/gpt-oss-120b'
+      : process.env.OPENAI_MODEL?.trim() || 'gpt-4o-mini';
+
   const grounded = buildGroundedHelp(
     parsed.data.message,
     parsed.data.language,
     parsed.data.pathname,
   );
 
-  if (!apiKey) {
+  if (!provider || !apiKey) {
     return NextResponse.json({
-      reply: `${grounded.reply}\n\nNote: Live generative AI responses require OPENAI_API_KEY in server environment variables; this reply came directly from the verified Nexviora catalogue.`,
+      reply: `${grounded.reply}\n\nNote: Live generative AI responses require GROQ_API_KEY or OPENAI_API_KEY in server environment variables; this reply came directly from the verified Nexviora catalogue.`,
       matches: grounded.matches,
       providerConfigured: false,
       mode: 'catalog_help',
@@ -149,7 +161,7 @@ export async function POST(request: Request) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 15_000);
 
-    const res = await fetch('https://api.openai.com/v1/chat/completions', {
+    const res = await fetch(apiUrl, {
       method: 'POST',
       signal: controller.signal,
       headers: {
@@ -157,8 +169,8 @@ export async function POST(request: Request) {
         Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
-        model: process.env.OPENAI_MODEL?.trim() || 'gpt-4o-mini',
-        max_tokens: 350,
+        model,
+        max_tokens: 450,
         temperature: 0.4,
         messages: [
           {
@@ -195,7 +207,7 @@ Ground every course/domain answer strictly in the official Nexviora 12-domain / 
       reply,
       matches: grounded.matches,
       providerConfigured: true,
-      mode: 'openai',
+      mode: provider,
     });
   } catch {
     return NextResponse.json({
